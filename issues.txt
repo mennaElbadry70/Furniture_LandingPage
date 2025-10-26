@@ -1,0 +1,8 @@
+1- add anchor tags to sections in header and footer ==DONE
+2- style links in header ==PROCESSING
+3- style cart icons ===DONE
+4- style cards in products (button price) ===DONE
+5- fix products heading move it to the left ===DONE
+
+#CONTACT SECTION
+#HERO SECTION RESPONSIVNESS

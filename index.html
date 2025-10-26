@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- MAIN CSS FILE -->
+    <link href="style.css" rel="stylesheet" />
+    <!-- GOOGLE FONT ROBOTO -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <!-- GOOGLE FONTS WORK SANS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <!-- FONT AWESOME ICONS -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <!-- GOOGLE ICONS -->
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/icon?family=Material+Icons"
+    />
+    <title>Funriture-Template</title>
+  </head>
+  <body>
+    <!-- START HEADER -->
+    <header class="header" id="header">
+      <div class="container">
+        <div class="logo">
+          <h1>Furniture</h1>
+        </div>
+        <!-- Hidden checkbox to toggle menu -->
+        <input type="checkbox" id="menu-toggle" />
+
+        <!-- Burger Icon -->
+        <label for="menu-toggle" class="menu-icon">
+          <span></span>
+          <span></span>
+          <span></span>
+        </label>
+        <ul class="links">
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#about-us">About Us</a></li>
+          <li><a href="#products">Products</a></li>
+          <li>
+            <button class="green-button">Contact Us</button>
+          </li>
+        </ul>
+      </div>
+    </header>
+    <!-- END HEADER -->
+    <!-- START HERO SECTION -->
+    <div id="home" class="hero-section">
+      <div class="container">
+        <div class="hero-text">
+          <p>We Are</p>
+          <h1><span>Modern</span> Furniture Center</h1>
+          <p>
+            We help you to create organize your room to be more cozy, design by
+            professional interior designer
+          </p>
+          <button class="green-button">See Our Product</button>
+        </div>
+      </div>
+      <div class="content">
+        <div class="gray-section"></div>
+        <div class="cover-section">
+          <img src="images/heroCover 88.svg" />
+        </div>
+      </div>
+    </div>
+    <!-- END HERO SECTION -->
+    <!-- START ABOUT -->
+    <div id="about-us" class="about">
+      <div class="container">
+        <div class="text-image-side">
+          <div class="titles">
+            <h1 class="section-title">All <span>About</span> Us</h1>
+            <p class="subtitle">Some of the interiors we provide you</p>
+          </div>
+          <div class="image">
+            <img src="images/aboutUs-cover.svg" alt="room" />
+          </div>
+        </div>
+        <div class="room-cards-side">
+          <div class="room-card">
+            <div class="room-image">
+              <img width="253px" height="193px" src="images/living.svg" />
+            </div>
+            <div class="room-description">
+              <div class="text-description">
+                <h2>Living Room</h2>
+                <p>
+                  As one of the most-frequente d spots in the home a living room
+                  sets the tone for the rest of the house.
+                </p>
+              </div>
+              <p class="read-more">Read More</p>
+            </div>
+          </div>
+          <div class="room-card">
+            <div class="room-image">
+              <img src="images/bedroom.svg" />
+            </div>
+            <div class="room-description">
+              <h2>Bedroom</h2>
+              <p>
+                Unleash your creativity to make not only comfortable but also a
+                pleasant place to start and end your day.
+              </p>
+              <p class="read-more">Read More</p>
+            </div>
+          </div>
+          <div class="room-card">
+            <div class="room-image">
+              <img src="images/desk.svg" />
+            </div>
+            <div class="room-description">
+              <h2>Office</h2>
+              <p>
+                The home office design ideas featured here are maximized for
+                efficiency, optimized for space, and improvised for comfort by
+                Spacejoy designers.
+              </p>
+              <p class="read-more">Read More</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- END ABOUT -->
+    <!-- START PRODUCTS -->
+    <div id="products" class="products">
+      <div class="container">
+        <div class="details-parent">
+          <div class="title-seeAll">
+            <h1 class="section-title"><span>Our</span> Products</h1>
+            <p class="seeAll">See All</p>
+          </div>
+          <ul>
+            <li><a class="active" href="#">All</a></li>
+            <li><a href="#">Bed</a></li>
+            <li><a href="#">Chair</a></li>
+            <li><a href="#">Light</a></li>
+            <li><a href="#">Sofa</a></li>
+          </ul>
+        </div>
+        <div class="products-parent">
+          <div class="product-card">
+            <div class="text-area">
+              <div class="text">
+                <p>Chair</p>
+                <p>Glossy Cube</p>
+              </div>
+              <div class="cart-icon">
+                <i class="fa-solid fa-cart-shopping"></i>
+              </div>
+            </div>
+            <div class="product-image">
+              <img src="images/chair.svg" />
+            </div>
+            <div class="product-price">Rp.300.000</div>
+          </div>
+          <div class="product-card">
+            <div class="text-area">
+              <div class="text">
+                <p>Table</p>
+                <p>Wooden Side</p>
+              </div>
+              <div class="cart-icon">
+                <i class="fa-solid fa-cart-shopping"></i>
+              </div>
+            </div>
+            <div class="product-image">
+              <img src="images/smallTable.svg" />
+            </div>
+            <div class="product-price">Rp.200.000</div>
+          </div>
+          <div class="product-card">
+            <div class="text-area">
+              <div class="text">
+                <p>Sofa</p>
+                <p>Upholstery Sotka</p>
+              </div>
+              <div class="cart-icon">
+                <i class="fa-solid fa-cart-shopping"></i>
+              </div>
+            </div>
+            <div class="product-image">
+              <img src="images/couch.svg" />
+            </div>
+            <div class="product-price">Rp.700.000</div>
+          </div>
+          <div class="product-card">
+            <div class="text-area">
+              <div class="text">
+                <p>Bed</p>
+                <p>Headboard</p>
+              </div>
+              <div class="cart-icon">
+                <i class="fa-solid fa-cart-shopping"></i>
+              </div>
+            </div>
+            <div class="product-image">
+              <img src="images/bed.svg" />
+            </div>
+            <div class="product-price">Rp.900.000</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- END PRODUCTS -->
+    <!-- START CONTACT -->
+    <div id="contact" class="contact">
+      <div class="container">
+        <div class="text-form-side">
+          <div class="text">
+            <h1 class="section-title">Get In <span>Touch</span></h1>
+            <p>
+              Have a question about pricing, plan, or anything about us? Fill
+              out the form or call us, and our expert will give you a better
+              suggestion.
+            </p>
+          </div>
+          <form class="form">
+            <div class="name-inputs">
+              <input type="text" id="firstName" placeholder="First name" />
+              <input type="text" id="lastName" placeholder="Last name" />
+            </div>
+
+            <input type="email" id="emailAddress" placeholder="Email Address" />
+
+            <input id="phoneNumber" placeholder="Phone number" />
+
+            <input id="messageInput" placeholder="Write your message" />
+            <button id="formButton" class="green-button" type="submit">
+              Send Message
+            </button>
+          </form>
+        </div>
+        <div class="map">
+          <img src="images/Maps.svg" />
+        </div>
+      </div>
+    </div>
+    <!-- END CONTACT -->
+    <!-- START REVIEW  -->
+    <div id="reviews" class="reviews">
+      <div class="container">
+        <div class="section-title">
+          <h1><span>What</span> People Say <span>About US</span></h1>
+        </div>
+        <div class="review-parent">
+          <div class="review-card">
+            <div class="text-review">
+              <p>
+                It is a long established fact that a reader will be distracted
+                by the readable content of a page when looking at its layout.
+              </p>
+            </div>
+            <div class="review-image">
+              <img src="images/female-review.svg" />
+              <p class="reviewer-name">Lora Smith</p>
+            </div>
+          </div>
+          <div class="review-card">
+            <div class="text-review">
+              <p>
+                It is a long established fact that a reader will be distracted
+                by the readable content of a page when looking at its layout.
+              </p>
+            </div>
+            <div class="review-image">
+              <img src="images/hijabi-rebiew.svg" />
+              <p class="reviewer-name">Fatima Hassan</p>
+            </div>
+          </div>
+          <div class="review-card">
+            <div class="text-review">
+              <p>
+                It is a long established fact that a reader will be distracted
+                by the readable content of a page when looking at its layout.
+              </p>
+            </div>
+            <div class="review-image">
+              <img src="images/asian-review.svg" />
+              <p class="reviewer-name">Amy Adams</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- END REVIEW  -->
+    <!-- START FOOTER -->
+    <div class="footer">
+      <div class="container">
+        <div class="top-footer">
+          <div class="newsletter">
+            <h1 class="section-title">
+              <span>Sign up to our</span> newsletter
+            </h1>
+            <p>
+              Stay up to date with the latest news, announcements, and articles.
+            </p>
+          </div>
+          <div class="form">
+            <input type="email" placeholder="Enter your email address" />
+            <button class="green-button form-button" type="submit">
+              Subscirbe
+            </button>
+          </div>
+        </div>
+        <div class="bottom-footer">
+          <h1>Furniture</h1>
+          <ul class="tabs">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about-us">About</a></li>
+            <li><a href="#products">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+          <ul class="icons">
+            <li>
+              <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            </li>
+            <li>
+              <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+            </li>
+            <li>
+              <a href="#"><i class="fa-brands fa-twitter"></i></a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <!-- END FOOTER -->
+  </body>
+</html>
